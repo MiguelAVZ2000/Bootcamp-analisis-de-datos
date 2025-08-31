@@ -1,0 +1,19 @@
+AD_PRES	President	20.080	40.000
+AD_VP	Administration Vice President	15.000	30.000
+AD_ASST	Administration Assistant	3.000	6.000
+FI_MGR	Finance Manager	8.200	16.000
+FI_ACCOUNT	Accountant	4.200	9.000
+AC_MGR	Accounting Manager	8.200	16.000
+AC_ACCOUNT	Public Accountant	4.200	9.000
+SA_MAN	Sales Manager	10.000	20.080
+SA_REP	Sales Representative	6.000	12.008
+PU_MAN	Purchasing Manager	8.000	15.000
+PU_CLERK	Purchasing Clerk	2.500	5.500
+ST_MAN	Stock Manager	5.500	8.500
+ST_CLERK	Stock Clerk	2.008	5.000
+SH_CLERK	Shipping Clerk	2.500	5.500
+IT_PROG	Programmer	4.000	10.000
+MK_MAN	Marketing Manager	9.000	15.000
+MK_REP	Marketing Representative	4.000	9.000
+HR_REP	Human Resources Representative	4.000	9.000
+PR_REP	Public Relations Representative	4.500	10.500

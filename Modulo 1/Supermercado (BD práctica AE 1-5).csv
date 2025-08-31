@@ -1,0 +1,49 @@
+rut;nombre;direccion;comuna;fecha_nacimiento;telefono;email;numero_boleta;fecha;codigo_producto;nombre_producto;precio;cantidad
+11223344-4;Tomás Ramírez;;Arica;31-12-1994;;tomas@example.com;;;;;;
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;11;02-11-2023;107;Café;$5.000;4
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;11;02-11-2023;109;Galletas;$3.500;7
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;16;14-11-2023;119;Pescado;$9.000;4
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;1;05-11-2023;101;Arroz;$1.500;3
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;1;05-11-2023;103;Aceite de cocina;$18.000;6
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;1;05-11-2023;106;Azúcar;$2.500;2
+23456789-1;Pedro Rodríguez;;Valparaíso;10-03-1988;912345678;pedro@example.com;3;09-11-2023;107;Café;$5.000;8
+23456789-1;Pedro Rodríguez;;Valparaíso;10-03-1988;912345678;pedro@example.com;3;09-11-2023;110;Mantequilla;$2.800;4
+33445566-5;Camila Torres;Calle Cibernética 456;;14-02-1993;977894512;camila@example.com;;;;;;
+33445566-7;Mateo Díaz;;Viña del Mar;28-02-2002;967894512;mateo@example.com;12;04-11-2023;111;Queso;$6.000;5
+33445566-7;Mateo Díaz;;Viña del Mar;28-02-2002;967894512;mateo@example.com;17;17-11-2023;120;Helado;$2.500;2
+34567890-2;Carla González;Calle Inventada 789;;05-12-1999;934567890;carla@example.com;4;12-11-2023;112;Yogur;$2.000;7
+45678901-3;Diego Martínez;Avenida Irreal 987;La Serena;;;diego@example.com;5;15-11-2023;113;Agua mineral;$1.200;3
+55667788-6;Matías Castro;Avenida Innovación 321;;08-06-1992;923478965;;;;;;;
+55667788-9;Valentina Herrera;Avenida Tecnológica 123;;05-04-1997;923478965;valentina@example.com;18;20-11-2023;101;Arroz;$1.500;9
+55667788-9;Valentina Herrera;Avenida Tecnológica 123;;05-04-1997;923478965;valentina@example.com;18;20-11-2023;102;Fideos;$1.200;2
+55667788-9;Valentina Herrera;Avenida Tecnológica 123;;05-04-1997;923478965;valentina@example.com;18;20-11-2023;103;Aceite de cocina;$18.000;5
+55667788-9;Valentina Herrera;Avenida Tecnológica 123;;05-04-1997;923478965;valentina@example.com;13;06-11-2023;112;Yogur;$2.000;8
+56789012-4;Ana López;;;18-08-1990;978901234;ana@example.com;6;18-11-2023;115;Frutas frescas;$7.000;2
+67890123-5;Luisa Fernández;Calle Ficticia 321;Rancagua;25-04-2005;;luisa@example.com;7;21-11-2023;116;Verduras;$5.500;5
+67890123-5;Luisa Fernández;Calle Ficticia 321;Rancagua;25-04-2005;;luisa@example.com;7;21-11-2023;119;Pescado;$9.000;9
+77889900-1;Martín Gómez;;Iquique;17-10-1996;955678902;martin@example.com;19;23-11-2023;104;Harina;$2.000;3
+77889900-1;Martín Gómez;;Iquique;17-10-1996;955678902;martin@example.com;19;23-11-2023;106;Azúcar;$2.500;7
+77889900-1;Martín Gómez;;Iquique;17-10-1996;955678902;martin@example.com;14;08-11-2023;113;Agua mineral;$1.200;3
+77889900-1;Martín Gómez;;Iquique;17-10-1996;955678902;martin@example.com;14;08-11-2023;116;Verduras;$5.500;1
+77889900-7;Renata Flores;;Copiapó;;;renata@example.com;;;;;;
+78901234-6;Javier Torres;Avenida de Ensueño 654;Temuco;30-11-1985;923456789;;8;24-11-2023;120;Helado;$2.500;4
+87654321-0;María Sánchez;Avenida Imaginaria 456;Concepción;20-10-1995;987654321;maria@example.com;2;07-11-2023;102;Fideos;$1.200;5
+87654321-0;María Sánchez;Avenida Imaginaria 456;Concepción;20-10-1995;987654321;maria@example.com;2;07-11-2023;104;Harina;$2.000;1
+89012345-7;Marta Ramírez;Calle Soñada 210;;;;;9;27-11-2023;101;Arroz;$1.500;6
+89012345-7;Marta Ramírez;Calle Soñada 210;;;;;9;27-11-2023;104;Harina;$2.000;2
+90123456-8;Daniel Silva;;Puerto Montt;;;;10;29-11-2023;105;Leche;$3.000;1
+90123456-8;Daniel Silva;;Puerto Montt;;;;10;29-11-2023;106;Azúcar;$2.500;3
+99001122-3;Sofía Pérez;Calle Digital 789;;22-09-2001;912345672;sofia@example.com;20;26-11-2023;107;Café;$5.000;1
+99001122-3;Sofía Pérez;Calle Digital 789;;22-09-2001;912345672;sofia@example.com;15;11-11-2023;117;Carne de pollo;$4.800;6
+99001122-8;Nicolás Ruiz;Calle Programación 210;;03-11-2003;955678902;nicolas@example.com;;;;;;
+;;;;;;;;;108;Pan;$1.500;
+;;;;;;;;;114;Jugos;$4.000;
+;;;;;;;;;118;Carne de res;$10.000;
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;21;02-11-2023;120;Helado;$2.500;4
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;21;02-11-2023;102;Fideos;$1.200;5
+11223344-5;Laura Rojas;Calle Virtual 567;Antofagasta;12-07-1998;945678321;laura@example.com;22;14-11-2023;104;Harina;$2.000;1
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;23;05-11-2023;101;Arroz;$1.500;6
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;23;05-11-2023;104;Harina;$2.000;2
+12345678-9;Juan Pérez;Calle Falsa 123;Santiago;15-05-2000;912345678;juan@example.com;23;05-11-2023;105;Leche;$3.000;1
+23456789-1;Pedro Rodríguez;;Valparaíso;17-03-1988;912345678;pedro@example.com;24;09-11-2023;116;Verduras;$5.500;10
+23456789-1;Pedro Rodríguez;;Valparaíso;17-03-1988;912345678;pedro@example.com;24;09-11-2023;119;Pescado;$9.000;20
